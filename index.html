@@ -25,6 +25,11 @@
 #a1-mini-ingombri h3,#a1-mini-ingombri h4{margin:0;color:#173b52}
 #a1-mini-ingombri figcaption{font-size:15px;color:#53636e}
 #a1-mini-ingombri figure{break-inside:avoid}
+#a1-mini-ingombri .wall{fill:#e2e8eb;stroke:#53636e}
+#a1-mini-ingombri .dim{fill:none;stroke:#23313b}
+#a1-mini-ingombri .dim-platsa{fill:none;stroke:#a93535}
+#a1-mini-ingombri .dim-label{fill:#23313b;font:500 30px system-ui;text-anchor:middle;stroke:#fff;stroke-width:3px;paint-order:stroke}
+#a1-mini-ingombri .dim-label-platsa{fill:#a93535}
 </style><main><header><small style="color:#cbdde8">GUIDA TECNICA • DICEMBRE 2026</small><h1>Postazioni IKEA per A1 mini e A1</h1><p>Un mobile basso a vano singolo per A1 mini con AMS Lite, una postazione aperta per A1 e la guida originale al PLATSA da 120 cm.</p><a href="https://note.com/fixsenia/n/n198e9ab37146">Articolo originale e fotografie ↗</a></header>
 <nav id="indice" aria-labelledby="titolo-indice">
   <h2 id="titolo-indice">Indice</h2>
@@ -71,50 +76,77 @@
   <div class="legend"><span><i></i>A1 mini</span><span><i class="second"></i>AMS Lite</span></div>
 
   <figure>
-    <h4>Pianta · vista dall’alto</h4>
-    <svg viewBox="0 0 804 475" role="img" aria-label="Vano METOD centrato, con A1 mini a sinistra e AMS a destra. I due fianchi tratteggiati del PLATSA intersecano l’ingombro. La fascia tratteggiata blu rappresenta i 390 millimetri di corsa utile in profondità.">
-      <path class="edge" d="M20 452V25H784V452"/>
-      <rect class="travel" x="96" y="46" width="358" height="390"/>
-      <rect class="printer" x="111" y="84" width="328" height="315" rx="9"/>
-      <rect class="detail" x="137" y="146" width="189" height="189" rx="6"/>
-      <path class="detail" d="M231 135V108m-10 10 10-10 10 10m-10 229v27m-10-10 10 10 10-10"/>
-      <rect class="ams" x="504" y="148" width="204" height="186" rx="14"/>
-      <path class="detail" d="M523 169h166v144H523z M606 169v144 M523 241h166"/>
-      <path class="limit" d="M117 25V452M687 25V452"/>
-      <path class="edge" d="M454 454v-18m0 9h50m0-9v18"/>
+    <h4>Pianta · larghezza e distanza tra le unità</h4>
+    <svg viewBox="0 0 840 805" role="img" aria-label="Pianta. METOD: 800 millimetri esterni, circa 764 interni. PLATSA: circa 570 interni. Distanza consigliata tra A1 mini e AMS Lite: 50 millimetri.">
+      <path class="wall" d="M20 150h18v590H20z M802 150h18v590h-18z"/>
+      <path class="edge" d="M38 150h764"/>
+      <g transform="translate(18 195)">
+        <rect class="travel" x="96" y="46" width="358" height="390"/>
+        <rect class="printer" x="111" y="84" width="328" height="315" rx="9"/>
+        <rect class="detail" x="137" y="146" width="189" height="189" rx="6"/>
+        <path class="detail" d="M231 135V108m-10 10 10-10 10 10m-10 229v27m-10-10 10 10 10-10"/>
+        <rect class="ams" x="504" y="148" width="204" height="186" rx="14"/>
+        <path class="detail" d="M523 169h166v144H523z M606 169v144 M523 241h166"/>
+      </g>
+      <path class="limit" d="M135 150V700M705 150V700"/>
+      <path class="dim" d="M20 45H820M20 35v20m800-20v20 M38 92H802M38 82v20m764-20v20 M472 669H522M472 657v24m50-24v24"/>
+      <path class="dim-platsa" d="M135 137H705M135 127v20m570-20v20"/>
+      <text class="dim-label" x="420" y="34">800 mm · esterno METOD</text>
+      <text class="dim-label" x="420" y="81">≈ 764 mm · interno METOD</text>
+      <text class="dim-label dim-label-platsa" x="420" y="126">≈ 570 mm · interno PLATSA</text>
+      <text class="dim-label" x="497" y="713">50 mm</text>
+      <path class="dim-platsa" d="M120 754H720m-600-10v20m600-20v20"/>
+      <text class="dim-label dim-label-platsa" x="420" y="794">600 mm · esterno PLATSA</text>
     </svg>
-    <figcaption>50 mm consigliati tra le unità. Le linee rosse mostrano i fianchi del PLATSA da circa 570 mm interni. Il contorno largo indica il METOD da circa 764 mm. La posizione fronte-retro dei dispositivi è indicativa.</figcaption>
+    <figcaption>Fronte in basso. I tratti rossi segnano la posizione stimata dei fianchi del PLATSA. Le sagome e la posizione delle unità in profondità sono indicative.</figcaption>
   </figure>
 
   <figure>
-    <h4>Alzato frontale · larghezza e altezza</h4>
-    <svg viewBox="0 0 804 560" role="img" aria-label="Sagoma frontale centrata nel METOD: 612 millimetri complessivi, con 76 millimetri liberi circa a ciascun lato. Nel PLATSA mancano circa 42 millimetri. Altezza del gruppo con tubi 483 millimetri.">
-      <path class="edge" d="M20 522V25M784 522V25M20 522H784"/>
-      <path class="limit" d="M117 25V522M687 25V522"/>
-      <rect class="printer" x="126" y="471" width="312" height="51" rx="6"/>
-      <path class="printer" d="M386 157h52v314h-52z M96 269h290v27H96z M166 235h67v102h-67z"/>
-      <path class="ams" d="M504 522l70-38V259h64v225l70 38z"/>
-      <rect class="ams" x="504" y="225" width="204" height="75" rx="33"/>
-      <path class="detail" d="M199 235C194 79 294 39 363 39S563 112 598 225M210 235C208 89 302 51 363 51S607 118 643 225"/>
-      <path class="guide" d="M45 39H361M96 516V549M708 516V549"/>
-      <path class="edge" d="M49 39V522m-7-483h14m-14 483h14M96 545h612m0-7v14m-612-14v14"/>
+    <h4>Alzato frontale · ingombro, fianchi e margini</h4>
+    <svg viewBox="0 0 890 690" role="img" aria-label="Alzato frontale. Gruppo largo 612 millimetri e alto 483 con tubi. Nel METOD, fianchi da 18 millimetri e circa 76 millimetri liberi a sinistra e a destra se il gruppo è centrato.">
+      <path class="wall" d="M55 60h18v462H55z M837 60h18v462h-18z"/>
+      <path class="edge" d="M73 522h764"/>
+      <g transform="translate(53 0)">
+        <rect class="printer" x="126" y="471" width="312" height="51" rx="6"/>
+        <path class="printer" d="M386 157h52v314h-52z M96 269h290v27H96z M166 235h67v102h-67z"/>
+        <path class="ams" d="M504 522l70-38V259h64v225l70 38z"/>
+        <rect class="ams" x="504" y="225" width="204" height="75" rx="33"/>
+        <path class="detail" d="M199 235C194 79 294 39 363 39S563 112 598 225M210 235C208 89 302 51 363 51S607 118 643 225"/>
+      </g>
+      <path class="guide" d="M105 39H416M149 522V633M761 522V633"/>
+      <path class="dim" d="M100 39V522m-9-483h18m-18 483h18 M149 624H761m-612-10v20m612-20v20 M73 563h76m-76-10v20m76-20v20 M761 563h76m-76-10v20m76-20v20 M55 60V40H167"/>
+      <text class="dim-label" x="236" y="47">18 mm · fianco</text>
+      <text class="dim-label" transform="translate(38 281) rotate(-90)">483 mm · con tubi</text>
+      <text class="dim-label" x="111" y="602">≈ 76 mm</text>
+      <text class="dim-label" x="799" y="602">≈ 76 mm</text>
+      <text class="dim-label" x="455" y="668">612 mm · gruppo affiancato</text>
     </svg>
-    <figcaption>612 mm di larghezza complessiva e 483 mm in altezza con il percorso dei tubi di riferimento. Nel PLATSA mancano circa 42 mm. Nel METOD avanzano circa 152 mm, pari a 76 mm per lato se centrato.</figcaption>
+    <figcaption>I margini ai lati valgono per il METOD con il gruppo centrato. IKEA indica fianchi da 18 mm per il METOD. Per il PLATSA è riportata la larghezza utile stimata, dalla quale mancano circa 42 mm.</figcaption>
   </figure>
 
   <figure>
-    <h4>Alzato laterale · profondità e altezza</h4>
-    <svg viewBox="0 0 545 540" role="img" aria-label="A1 mini di lato. L’inviluppo tratteggiato è profondo 390 millimetri e l’altezza indicativa fino ai tubi è 483 millimetri. Lo schienale è a destra.">
-      <path class="edge" d="M18 505H511V25"/>
-      <path class="travel" d="M48 505v-95h390v95z"/>
-      <rect class="printer" x="86" y="461" width="315" height="44" rx="6"/>
-      <path class="printer" d="M304 144h47v317h-47z M162 253h142v44H162z"/>
-      <path class="detail" d="M185 253C182 54 247 22 291 22s82 104 86 139"/>
-      <path class="detail" d="M400 483c82 1 36-92 32-103"/>
-      <path class="guide" d="M42 22H291M48 413v116m390-116v116"/>
-      <path class="edge" d="M31 22v483m-7-483h14m-14 483h14M48 523h390m0-7v14m-390-14v14"/>
+    <h4>Alzato laterale · profondità, altezza e piatto</h4>
+    <svg viewBox="0 0 860 1040" role="img" aria-label="Alzato laterale. METOD alto 800 millimetri e profondo 590 senza binario o 600 con binario. PLATSA alto 600 e profondo 550. La corsa del piatto richiede 390 millimetri.">
+      <path class="edge" d="M120 50H710V850H120"/>
+      <path class="limit" d="M120 250H670V850"/>
+      <path class="edge" d="M120 832H710"/>
+      <g transform="translate(155 327)">
+        <path class="travel" d="M48 505v-95h390v95z"/>
+        <rect class="printer" x="86" y="461" width="315" height="44" rx="6"/>
+        <path class="printer" d="M304 144h47v317h-47z M162 253h142v44H162z"/>
+        <path class="detail" d="M185 253C182 54 247 22 291 22s82 104 86 139M400 483c82 1 36-92 32-103"/>
+      </g>
+      <path class="dim" d="M90 50V850m-10-800h20m-20 800h20 M120 903H710m-590-10v20m590-20v20 M203 715H593m-390-10v20m390-20v20"/>
+      <path class="dim-platsa" d="M763 250V850m-10-600h20m-20 600h20 M120 214H670m-550-10v20m550-20v20"/>
+      <text class="dim-label" transform="translate(50 450) rotate(-90)">800 mm · METOD</text>
+      <text class="dim-label dim-label-platsa" transform="translate(805 550) rotate(-90)">600 mm · PLATSA</text>
+      <text class="dim-label dim-label-platsa" x="395" y="201">550 mm · PLATSA</text>
+      <text class="dim-label" x="398" y="700">390 mm · corsa piatto</text>
+      <text class="dim-label" x="415" y="945">590 mm · METOD senza binario</text>
+      <path class="dim" d="M120 979H720m-600-10v20m600-20v20"/>
+      <text class="dim-label" x="420" y="1020">600 mm · METOD con binario</text>
     </svg>
-    <figcaption>390 mm per la corsa del piatto. Controlla a parte cavo verso lo schienale, profondità delle bobine e spazio sopra i tubi. AMS omesso da questa proiezione.</figcaption>
+    <figcaption>Fronte a sinistra. IKEA indica 600 mm di profondità esterna per il METOD con binario. Le altezze sono quelle delle strutture, senza gambe e piani aggiunti. Verifica la profondità interna davanti allo schienale, la curva del cavo e lo spazio per le bobine. L’AMS Lite è omesso in questa vista.</figcaption>
   </figure>
 
   <table>
