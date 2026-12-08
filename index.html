@@ -6,6 +6,25 @@
 #indice a{display:inline-block;margin:0;padding:2px 0}
 [id]{scroll-margin-top:12px}
 @media(max-width:640px){#indice{padding:16px}.index-groups{grid-template-columns:1fr}}
+
+    #a1-mini-ingombri {display:grid;gap:var(--font-size-base)}
+    #a1-mini-ingombri figure {margin:0;display:grid;gap:calc(var(--font-size-base)*.4)}
+    #a1-mini-ingombri svg {display:block;width:100%;max-width:520px;height:auto;margin-inline:auto}
+    #a1-mini-ingombri .printer {fill:#cadfec;stroke:var(--viz-series-1)}
+    #a1-mini-ingombri .ams {fill:#d5ddd4;stroke:var(--viz-series-2)}
+    #a1-mini-ingombri .edge {fill:none;stroke:var(--muted-foreground)}
+    #a1-mini-ingombri .limit {fill:none;stroke:var(--destructive);stroke-dasharray:6 4}
+    #a1-mini-ingombri .detail {fill:none;stroke:var(--foreground)}
+    #a1-mini-ingombri .guide {fill:none;stroke:var(--muted-foreground);stroke-dasharray:5 4}
+    #a1-mini-ingombri .travel {fill:#e8f0f5;stroke:var(--viz-series-1);stroke-dasharray:6 4}
+    #a1-mini-ingombri svg * {vector-effect:non-scaling-stroke;stroke-width:1.4}
+    #a1-mini-ingombri .legend {display:flex;gap:.45em 1em;flex-wrap:wrap}
+    #a1-mini-ingombri .legend i {display:inline-block;width:.7em;height:.7em;margin-right:.35em;background:var(--viz-series-1)}
+    #a1-mini-ingombri .legend .second {background:var(--viz-series-2)}
+  #a1-mini-ingombri{--font-size-base:17px;--viz-series-1:#176494;--viz-series-2:#4a6b45;--background:#fff;--foreground:#23313b;--muted-foreground:#53636e;--destructive:#a93535;margin-top:24px}
+#a1-mini-ingombri h3,#a1-mini-ingombri h4{margin:0;color:#173b52}
+#a1-mini-ingombri figcaption{font-size:15px;color:#53636e}
+#a1-mini-ingombri figure{break-inside:avoid}
 </style><main><header><small style="color:#cbdde8">GUIDA TECNICA • DICEMBRE 2026</small><h1>Postazioni IKEA per A1 mini e A1</h1><p>Un mobile basso a vano singolo per A1 mini con AMS Lite, una postazione aperta per A1 e la guida originale al PLATSA da 120 cm.</p><a href="https://note.com/fixsenia/n/n198e9ab37146">Articolo originale e fotografie ↗</a></header>
 <nav id="indice" aria-labelledby="titolo-indice">
   <h2 id="titolo-indice">Indice</h2>
@@ -17,7 +36,8 @@
           <ul>
             <li><a href="#mini-platsa">PLATSA da 60 cm</a></li>
             <li><a href="#mini-metod">METOD da 80 cm</a></li>
-            <li><a href="#mini-montaggio">Montaggio e ingombri</a></li>
+            <li><a href="#a1-mini-ingombri">Tre viste e tolleranze</a></li>
+            <li><a href="#mini-montaggio">Montaggio e prova</a></li>
           </ul>
         </li>
         <li><a href="#a1">A1 e AMS Lite su TROTTEN</a></li>
@@ -43,9 +63,72 @@
   <h2>A1 mini e AMS Lite su un solo livello</h2>
   <p>La base del mobile diventa il piano comune. Il vano resta aperto davanti e si eliminano il ripiano intermedio e il vano inferiore per le scorte.</p>
   <h3 id="mini-platsa">PLATSA 60 × 55 × 60 cm</h3>
-  <p>La struttura <a href="https://www.ikea.com/it/it/p/platsa-struttura-bianco-10330972/">103.309.72</a> costa <strong>50 €</strong> ed è alta la metà del PLATSA originale. I 60 cm sono esterni. Nel progetto di riferimento la larghezza utile è circa 57 cm, quindi l’affiancamento di mini e AMS Lite con quattro bobine richiede una prova reale. Evita l’acquisto se la sagoma dei due dispositivi, con le bobine montate, supera il vano utile.</p>
+  <p>La struttura <a href="https://www.ikea.com/it/it/p/platsa-struttura-bianco-10330972/">103.309.72</a> costa <strong>50 €</strong> ed è alta la metà del PLATSA originale. I 60 cm sono esterni. Nel progetto di riferimento la larghezza utile è circa 57 cm, circa 42 mm in meno dei 612 mm indicati per le due unità affiancate. Il METOD descritto sotto offre spazio per rispettare la distanza consigliata.</p>
   <h3 id="mini-metod">METOD 80 × 60 × 80 cm</h3>
   <p>Se l’AMS Lite deve stare accanto alla stampante e hai spazio per un mobile più largo, la struttura <a href="https://www.ikea.com/it/it/p/metod-mobile-base-bianco-10205633/">102.056.33</a> costa <strong>41 €</strong> e offre 20 cm di larghezza esterna in più. Il prezzo riguarda la sola struttura. Supporti, fissaggi e finitura superiore vanno dimensionati in base al montaggio scelto.</p>
+<div id="a1-mini-ingombri">
+  <h3>Tre viste e tolleranze</h3>
+  <div class="legend"><span><i></i>A1 mini</span><span><i class="second"></i>AMS Lite</span></div>
+
+  <figure>
+    <h4>Pianta · vista dall’alto</h4>
+    <svg viewBox="0 0 804 475" role="img" aria-label="Vano METOD centrato, con A1 mini a sinistra e AMS a destra. I due fianchi tratteggiati del PLATSA intersecano l’ingombro. La fascia tratteggiata blu rappresenta i 390 millimetri di corsa utile in profondità.">
+      <path class="edge" d="M20 452V25H784V452"/>
+      <rect class="travel" x="96" y="46" width="358" height="390"/>
+      <rect class="printer" x="111" y="84" width="328" height="315" rx="9"/>
+      <rect class="detail" x="137" y="146" width="189" height="189" rx="6"/>
+      <path class="detail" d="M231 135V108m-10 10 10-10 10 10m-10 229v27m-10-10 10 10 10-10"/>
+      <rect class="ams" x="504" y="148" width="204" height="186" rx="14"/>
+      <path class="detail" d="M523 169h166v144H523z M606 169v144 M523 241h166"/>
+      <path class="limit" d="M117 25V452M687 25V452"/>
+      <path class="edge" d="M454 454v-18m0 9h50m0-9v18"/>
+    </svg>
+    <figcaption>50 mm consigliati tra le unità. Le linee rosse mostrano i fianchi del PLATSA da circa 570 mm interni. Il contorno largo indica il METOD da circa 764 mm. La posizione fronte-retro dei dispositivi è indicativa.</figcaption>
+  </figure>
+
+  <figure>
+    <h4>Alzato frontale · larghezza e altezza</h4>
+    <svg viewBox="0 0 804 560" role="img" aria-label="Sagoma frontale centrata nel METOD: 612 millimetri complessivi, con 76 millimetri liberi circa a ciascun lato. Nel PLATSA mancano circa 42 millimetri. Altezza del gruppo con tubi 483 millimetri.">
+      <path class="edge" d="M20 522V25M784 522V25M20 522H784"/>
+      <path class="limit" d="M117 25V522M687 25V522"/>
+      <rect class="printer" x="126" y="471" width="312" height="51" rx="6"/>
+      <path class="printer" d="M386 157h52v314h-52z M96 269h290v27H96z M166 235h67v102h-67z"/>
+      <path class="ams" d="M504 522l70-38V259h64v225l70 38z"/>
+      <rect class="ams" x="504" y="225" width="204" height="75" rx="33"/>
+      <path class="detail" d="M199 235C194 79 294 39 363 39S563 112 598 225M210 235C208 89 302 51 363 51S607 118 643 225"/>
+      <path class="guide" d="M45 39H361M96 516V549M708 516V549"/>
+      <path class="edge" d="M49 39V522m-7-483h14m-14 483h14M96 545h612m0-7v14m-612-14v14"/>
+    </svg>
+    <figcaption>612 mm di larghezza complessiva e 483 mm in altezza con il percorso dei tubi di riferimento. Nel PLATSA mancano circa 42 mm. Nel METOD avanzano circa 152 mm, pari a 76 mm per lato se centrato.</figcaption>
+  </figure>
+
+  <figure>
+    <h4>Alzato laterale · profondità e altezza</h4>
+    <svg viewBox="0 0 545 540" role="img" aria-label="A1 mini di lato. L’inviluppo tratteggiato è profondo 390 millimetri e l’altezza indicativa fino ai tubi è 483 millimetri. Lo schienale è a destra.">
+      <path class="edge" d="M18 505H511V25"/>
+      <path class="travel" d="M48 505v-95h390v95z"/>
+      <rect class="printer" x="86" y="461" width="315" height="44" rx="6"/>
+      <path class="printer" d="M304 144h47v317h-47z M162 253h142v44H162z"/>
+      <path class="detail" d="M185 253C182 54 247 22 291 22s82 104 86 139"/>
+      <path class="detail" d="M400 483c82 1 36-92 32-103"/>
+      <path class="guide" d="M42 22H291M48 413v116m390-116v116"/>
+      <path class="edge" d="M31 22v483m-7-483h14m-14 483h14M48 523h390m0-7v14m-390-14v14"/>
+    </svg>
+    <figcaption>390 mm per la corsa del piatto. Controlla a parte cavo verso lo schienale, profondità delle bobine e spazio sopra i tubi. AMS omesso da questa proiezione.</figcaption>
+  </figure>
+
+  <table>
+    <caption>Margini con 50 mm tra A1 mini e AMS Lite</caption>
+    <thead><tr><th scope="col">Mobile</th><th scope="col">Larghezza utile</th><th scope="col">Margine rispetto a 612 mm</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">PLATSA 60 × 55 × 60 cm</th><td>Circa 570 mm</td><td>Mancano 42 mm</td></tr>
+      <tr><th scope="row">METOD 80 × 60 × 80 cm</th><td>Circa 764 mm fra i fianchi</td><td>152 mm totali, circa 76 mm per lato se centrato</td></tr>
+    </tbody>
+  </table>
+  <p>La quota METOD deriva da 800 mm esterni meno due fianchi IKEA da 18 mm. Misura il passaggio più stretto, comprese eventuali sporgenze. I 390 mm indicano lo spazio per la corsa del piatto, mentre i 483 mm arrivano alla sommità dei tubi. Verifica anche la curva del cavo posteriore e lo spazio necessario per sfilare le bobine cariche.</p>
+  <p><small>Riferimenti alle <a href="https://3dcentrooeste.com.br/wp-content/uploads/2026/11/a1-mini-en.png">quote frontali</a>, alla <a href="https://3dcentrooeste.com.br/wp-content/uploads/2026/11/space1.png">corsa del piatto</a> e alla <a href="https://note.com/fixsenia/n/n198e9ab37146">misura interna del PLATSA nel progetto originale</a>.</small></p>
+  <p>Su un piano aperto, la <a href="https://www.ikea.com/it/it/cat/trotten-scrivanie-e-tavoli-da-ufficio-55993/">TROTTEN 120 × 70 cm</a> a <strong>79 €</strong> offre spazio per la mini e l’AMS Lite affiancati e accesso alle bobine senza fianchi laterali.</p>
+</div>
   <h3 id="mini-montaggio">Montaggio e prova di ingombro</h3>
   <ol>
     <li>Segna su un piano le misure interne effettive del mobile, includendo lo schienale, il passaggio dei cavi e lo spessore di un eventuale supporto.</li>
